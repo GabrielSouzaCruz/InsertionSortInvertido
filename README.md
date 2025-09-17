@@ -1,9 +1,3 @@
-Com certeza\! Preparei uma versão atualizada do arquivo `README.md`, destacando a nova funcionalidade de ordenação decrescente no `InsertionSort` e adicionando exemplos claros de como utilizá-la.
-
-Aqui está o `README.md` modificado:
-
------
-
 # Search and Sort Observer
 
 Este projeto em Java oferece uma rica implementação de diversos algoritmos de ordenação e busca, com um diferencial: o uso do padrão de projeto *Observer* para monitorar e notificar as operações internas dos algoritmos, como comparações e trocas de elementos.
